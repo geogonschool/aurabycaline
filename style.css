@@ -426,3 +426,134 @@ h3 {
     font-style: italic;
     font-size: 1.1rem;
 }
+
+.shop-hero {
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #faf6f1, #f8eef2);
+}
+
+.shop-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: #c89b3c;
+}
+
+.shop-hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #555;
+}
+
+.category-title {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.products-grid {
+    max-width: 1200px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+    transition: .3s;
+    text-align: center;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    color: #c89b3c;
+}
+
+.product-card p {
+    padding: 0 15px;
+}
+
+.product-card span {
+    display: block;
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.shop-btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 12px 25px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.shop-categories {
+    background: #faf6f1;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.collection-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.collection-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.collection-card h3 {
+    color: #c89b3c;
+}
+
+.shop-message {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.shop-message h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: #c89b3c;
+    font-size: 3rem;
+}
+
+.shop-message p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.luxury-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+    background: #c89b3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+}
+
+.luxury-btn:hover {
+    background: #a37b23;
+}
