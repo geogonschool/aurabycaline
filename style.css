@@ -557,3 +557,199 @@ h3 {
 .luxury-btn:hover {
     background: #a37b23;
 }
+
+/* ===================================
+   TABLETS
+=================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar nav {
+        gap: 20px;
+    }
+
+    .products-grid,
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brand-info,
+    .values {
+        flex-direction: column;
+    }
+
+    .info-box,
+    .value-card {
+        width: 100%;
+    }
+
+    .hero h1,
+    .shop-hero h1,
+    .faq-hero h1,
+    .contact-hero h1 {
+        font-size: 3rem;
+    }
+}
+
+/* ===================================
+   MOBILE PHONES
+=================================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding-top: 120px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .logo h2 {
+        font-size: 2rem;
+    }
+
+    .navbar nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 14px;
+    }
+
+    .search-container {
+        margin-top: 10px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .search-container input {
+        width: 80%;
+    }
+
+    .hero,
+    .shop-hero,
+    .faq-hero,
+    .contact-hero,
+    .about-hero {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .hero h1,
+    .shop-hero h1,
+    .faq-hero h1,
+    .contact-hero h1,
+    .about-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p,
+    .shop-hero p,
+    .faq-hero p,
+    .contact-hero p {
+        font-size: 1rem;
+    }
+
+    .products-grid,
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: auto;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-info,
+    .values {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .info-box,
+    .value-card {
+        width: 100%;
+    }
+
+    .faq-question {
+        font-size: 15px;
+    }
+
+    .faq-answer {
+        font-size: 14px;
+    }
+
+    .contact-card,
+    .product-card,
+    .collection-card {
+        margin-bottom: 15px;
+    }
+}
+
+/* ===================================
+   SMALL PHONES
+=================================== */
+
+@media screen and (max-width: 480px) {
+
+    .logo h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero h1,
+    .shop-hero h1,
+    .faq-hero h1,
+    .contact-hero h1,
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p,
+    .shop-hero p,
+    .faq-hero p,
+    .contact-hero p {
+        font-size: 14px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .luxury-btn,
+    .shop-btn,
+    .whatsapp-btn,
+    .contact-btn {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .search-container input {
+        width: 100%;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280
+        }
