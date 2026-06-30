@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | AuraByCaline</title>
+
+    <style>
+        .faq-hero {
+            background: linear-gradient(135deg, #f8eef2, #faf6f1);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .faq-hero h1 {
+            color: #c89b3c;
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .faq-hero p {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .faq-section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .faq-item {
+            background: #fff;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+        }
+
+        .faq-question {
+            padding: 20px;
+            background: #faf6f1;
+            cursor: pointer;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .faq-answer {
+            padding: 20px;
+            display: none;
+            line-height: 1.7;
+        }
+
+        .contact-cta {
+            text-align: center;
+            padding: 60px 20px;
+            background: #f8eef2;
+        }
+
+        .contact-cta h2 {
+            color: #c89b3c;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+        }
+
+        .whatsapp-btn:hover {
+            background: #1da851;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <h2>AuraByCaline</h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </header>
+
+    <section class="faq-hero">
+        <h1>Frequently Asked Questions</h1>
+        <p>
+            Find answers to the most common questions about our fragrances,
+            skincare, hair care products, fashion accessories, and ordering process.
+        </p>
+    </section>
+
+    <section class="faq-section">
+
+        <div class="faq-item">
+            <div class="faq-question">
+                What products does AuraByCaline offer?
+            </div>
+            <div class="faq-answer">
+                AuraByCaline specializes in luxury perfumes,
+                natural African hair care products, skincare solutions,
+                elegant scarves, and premium fashion accessories.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                How do I place an order?
+            </div>
+            <div class="faq-answer">
+                Simply contact us through WhatsApp at
+                +254 795 138 522. We will guide you through product
+                selection, pricing, and delivery arrangements.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you deliver across Kenya?
+            </div>
+            <div class="faq-answer">
+                Yes. We deliver to customers across Kenya through trusted courier services.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                What perfume brands are available?
+            </div>
+            <div class="faq-answer">
+                We stock over 30 unique and luxurious fragrances carefully selected to provide elegance,
+                sophistication and long-lasting impressions.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Are your hair products natural?
+            </div>
+            <div class="faq-answer">
+                Yes. We offer natural African hair care products including
+                T444Z Hair Food, T444Z Moisturizer, T444Z Shampoo and T444Z Conditioner.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                How do I know which fragrance is right for me?
+            </div>
+            <div class="faq-answer">
+                Reach out on WhatsApp and we will gladly help you choose a fragrance
+                that matches your personality, occasion, and preferences.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                Can I contact AuraByCaline on social media?
+            </div>
+            <div class="faq-answer">
+                Yes. You can connect with us on Facebook, Instagram and TikTok as AuraByCaline.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                What makes AuraByCaline unique?
+            </div>
+            <div class="faq-answer">
+                We believe in authentic elegance. Every fragrance, accessory,
+                skincare and haircare product is carefully curated to help you leave behind
+                an Aura that is exclusively yours.
+            </div>
+        </div>
+
+    </section>
+
+    <section class="contact-cta">
+        <h2>Still Have Questions?</h2>
+
+        <p>
+            Our team is always ready to assist you.
+        </p>
+
+        https://wa.me/254795138522
+    </section>
+
+    <script>
+
+        const questions =
+            document.querySelectorAll(".faq-question");
+
+        questions.forEach(question => {
+
+            question.addEventListener("click", () => {
+
+                const answer =
+                    question.nextElementSibling;
+
+                if (answer.style.display === "block") {
+                    answer.style.display = "none";
+                } else {
+                    answer.style.display = "block";
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
